@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="How the local research tool and its public documentation website handle data.">
+  <meta name="theme-color" content="#f8f7fc">
+  <title>Privacy Policy | Kids Animation Studio Research Tool</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Kids Animation Studio <span>Research Tool</span></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../application/index.html">Application Overview</a>
+      <a href="../privacy/index.html" aria-current="page">Privacy Policy</a>
+      <a href="../terms/index.html">Terms of Service</a>
+      <a href="../contact/index.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell article">
+    <header class="page-intro">
+      <p class="eyebrow">Data handling</p>
+      <h1>Privacy Policy</h1>
+      <p class="metadata">Policy version 30 November 2026</p>
+      <p class="lede">This policy covers the local Kids Animation Studio Research Tool and its public documentation website.</p>
+    </header>
+    <section aria-labelledby="accessed">
+      <h2 id="accessed">What the local application accesses</h2>
+      <p>The application uses <a href="https://developers.google.com/youtube/v3">YouTube API Services</a>. The operator submits research searches and public channel or video identifiers to the YouTube Data API v3 using a project API key. Google processes those requests under its <a href="https://www.google.com/policies/privacy">Privacy Policy</a>.</p>
+      <p>The collector reads public channel identifiers, titles, creation dates, public statistics and related metadata. It also reads public video identifiers, titles, descriptions, publication dates, durations, view counts, thumbnail URLs and available language or disclosure fields. Public titles and descriptions can contain information a publisher chose to publish. The tool uses those fields as research metadata.</p>
+      <p>The current application has no OAuth flow, YouTube account sign-in, viewer profiles, or account analytics. It does not retrieve private channel analytics, comments, viewing histories or video files, and it does not post or modify YouTube content. It is operated by adults for research.</p>
+      <p>Before research or analysis features are available, the local command-line tool displays its privacy notice and requires explicit acceptance of this policy. It saves only the accepted version, policy fingerprint and acceptance time in the operator’s local operating-system profile. A policy change requires renewed acceptance. The operator can review or withdraw consent locally. Cleanup commands remain available after withdrawal.</p>
+    </section>
+    <section aria-labelledby="use">
+      <h2 id="use">How the information is used and shared</h2>
+      <p>The operator uses the data locally to discover relevant public channels, track the completion of collections, inspect snapshots and produce baseline descriptive summaries. Raw responses may be cached in SQLite. Derived reports, CSV exports and operational quota records are stored in local project files. Quota records contain timing, endpoint and outcome information, not the API key or response body.</p>
+      <p>The Ollama client connects to the same workstation. Its current classification evaluation uses synthetic titles and descriptions. This project has not received approval for additional YouTube analytics and automated content tagging and has not submitted its collected YouTube records to the model for that purpose.</p>
+      <p>The project does not sell research data or upload the local database, API key, research exports or private source code to GitHub Pages. The operator handles the local files. A formal Google review can be arranged privately through the official audit channel and scoped to what the reviewer requests.</p>
+    </section>
+    <section aria-labelledby="storage">
+      <h2 id="storage">Storage, refresh and deletion</h2>
+      <dl class="component-list">
+        <div><dt>API response cache</dt><dd>Cached responses are eligible for reuse for 24 hours. Expired entries are removed when a collection-tool command runs.</dd></div>
+        <div><dt>Local YouTube snapshots</dt><dd>The collection tool removes records older than seven days when it runs. A subsequent collection can retrieve updated information. The tool does not refresh or delete files while it is closed.</dd></div>
+        <div><dt>CSV and analysis copies</dt><dd>The managed CSV group and baseline analysis outputs have a seven-day expiry based on the oldest source record. The app removes expired managed outputs when the relevant tool runs. Baseline analysis rejects expired source snapshots. The operator must refresh or remove copied CSVs, reports, databases and backups outside the managed paths. YouTube’s rules for this public API Data permit a maximum of 30 calendar days before deletion or refresh.</dd></div>
+        <div><dt>Manual removal</dt><dd>The collector’s <code>purge --all</code> command removes managed research data, the API cache, CSV exports and the default statistics outputs. Analysis outputs stored in a custom directory can be cleared using the analysis tool’s purge command for that directory. The collector retains the local operational quota log. The independent synthetic pilot outputs stay outside YouTube data cleanup. Removing local copies has no effect on YouTube’s own records.</dd></div>
+      </dl>
+      <p>See the <a href="https://developers.google.com/youtube/terms/developer-policies#e-handling-youtube-data-and-content">YouTube API Services Developer Policies on handling data</a>.</p>
+    </section>
+    <section aria-labelledby="security">
+      <h2 id="security">Credentials and requests</h2>
+      <p>The operator provides the project API key through a local environment variable or a local configuration file. The collector sends it over HTTPS to the official Google API endpoint. The documentation site never asks for a key, password or sign-in token.</p>
+      <p>The current client does not obtain access to users’ Google accounts. Google’s <a href="https://security.google.com/settings/security/permissions">account permissions page</a> shows the services you have separately connected to your Google account.</p>
+      <p>Contact <a href="mailto:e.engin.me@gmail.com">e.engin.me@gmail.com</a> for privacy questions or to request removal of an identifiable local copy. Include a public channel or video URL that identifies the record. The operator can review the request and confirm the scope of local removal.</p>
+    </section>
+    <section aria-labelledby="site-visits">
+      <h2 id="site-visits">Visiting this website</h2>
+      <p>The documentation is static. It has no account system, contact form, advertising, analytics scripts, embedded YouTube player or project-set cookies. GitHub Pages logs and stores visitors’ IP addresses for security as described in its hosting documentation. The <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a> describes how GitHub handles visitor information.</p>
+      <p>If you email the project, the operator uses the address and information you voluntarily provide to respond and handle the request. The email is handled through the selected email service. Please leave credentials and private records out of correspondence. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a>.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Kids Animation Studio Research Tool</p>
+      <nav aria-label="Site policies">
+        <a href="../privacy/index.html">Privacy Policy</a>
+        <a href="../terms/index.html">Terms of Service</a>
+        <a href="../contact/index.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
