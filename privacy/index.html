@@ -29,7 +29,7 @@
     <header class="page-intro">
       <p class="eyebrow">Data handling</p>
       <h1>Privacy Policy</h1>
-      <p class="metadata">Policy version 30 November 2026</p>
+      <p class="metadata">Policy version 2026-11-30.2 · 30 November 2026</p>
       <p class="lede">This policy covers the local Kids Animation Studio Research Tool and its public documentation website.</p>
     </header>
     <section aria-labelledby="accessed">
@@ -41,7 +41,7 @@
     </section>
     <section aria-labelledby="use">
       <h2 id="use">How the information is used and shared</h2>
-      <p>The operator uses the data locally to discover relevant public channels, track the completion of collections, inspect snapshots and produce baseline descriptive summaries. Raw responses may be cached in SQLite. Derived reports, CSV exports and operational quota records are stored in local project files. Quota records contain timing, endpoint and outcome information, not the API key or response body.</p>
+      <p>The operator uses the data locally to discover relevant public channels, track collections and inspect original public API fields. Raw responses may be cached in SQLite. The tool stores CSV exports and operational quota records locally. Quota records contain timing, endpoint and outcome information, without the API key or response body. The current version disables calculations of derived metrics and automated tagging of YouTube API records pending approval.</p>
       <p>The Ollama client connects to the same workstation. Its current classification evaluation uses synthetic titles and descriptions. This project has not received approval for additional YouTube analytics and automated content tagging and has not submitted its collected YouTube records to the model for that purpose.</p>
       <p>The project does not sell research data or upload the local database, API key, research exports or private source code to GitHub Pages. The operator handles the local files. A formal Google review can be arranged privately through the official audit channel and scoped to what the reviewer requests.</p>
     </section>
@@ -50,8 +50,8 @@
       <dl class="component-list">
         <div><dt>API response cache</dt><dd>Cached responses are eligible for reuse for 24 hours. Expired entries are removed when a collection-tool command runs.</dd></div>
         <div><dt>Local YouTube snapshots</dt><dd>The collection tool removes records older than seven days when it runs. A subsequent collection can retrieve updated information. The tool does not refresh or delete files while it is closed.</dd></div>
-        <div><dt>CSV and analysis copies</dt><dd>The managed CSV group and baseline analysis outputs have a seven-day expiry based on the oldest source record. The app removes expired managed outputs when the relevant tool runs. Baseline analysis rejects expired source snapshots. The operator must refresh or remove copied CSVs, reports, databases and backups outside the managed paths. YouTube’s rules for this public API Data permit a maximum of 30 calendar days before deletion or refresh.</dd></div>
-        <div><dt>Manual removal</dt><dd>The collector’s <code>purge --all</code> command removes managed research data, the API cache, CSV exports and the default statistics outputs. Analysis outputs stored in a custom directory can be cleared using the analysis tool’s purge command for that directory. The collector retains the local operational quota log. The independent synthetic pilot outputs stay outside YouTube data cleanup. Removing local copies has no effect on YouTube’s own records.</dd></div>
+        <div><dt>CSV and legacy analysis copies</dt><dd>Managed CSVs and earlier analysis outputs have a seven-day expiry based on the oldest source record. The app removes expired managed outputs when the relevant tool runs. The operator must refresh or remove copied CSVs, reports, databases and backups outside the managed paths. YouTube’s rules for this public API Data permit a maximum of 30 calendar days before deletion or refresh.</dd></div>
+        <div><dt>Manual removal</dt><dd><code>market_analysis purge --all</code> removes only managed legacy analysis outputs. <code>market_research purge --all</code> also removes managed research records, the cache and CSV exports. The quota log and synthetic pilot outputs are retained. Local cleanup leaves YouTube’s own records intact.</dd></div>
       </dl>
       <p>See the <a href="https://developers.google.com/youtube/terms/developer-policies#e-handling-youtube-data-and-content">YouTube API Services Developer Policies on handling data</a>.</p>
     </section>
