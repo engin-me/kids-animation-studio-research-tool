@@ -34,7 +34,7 @@
     <section aria-labelledby="components">
       <h2 id="components">Current components</h2>
       <dl class="component-list">
-        <div><dt>Python</dt><dd>Runs discovery, collection, exports and offline descriptive reporting. The command-line tool requires explicit acceptance of the current privacy policy before research or analysis can begin.</dd></div>
+        <div><dt>Python</dt><dd>Runs discovery, collection and exports. The command-line tool requires explicit acceptance of the current privacy policy before research or the synthetic pilot can begin.</dd></div>
         <div><dt>YouTube Data API v3</dt><dd>Read-only requests retrieve public channel and video metadata and statistics. The collector tracks estimated quota use, caches responses and can resume interrupted work.</dd></div>
         <div><dt>SQLite and CSV</dt><dd>Public metadata and collection state are stored on the workstation. CSV files support local review. The analysis module opens the source database read-only and writes its outputs separately.</dd></div>
         <div><dt>Ollama and Qwen</dt><dd>The model runs on the same workstation through a loopback-only client. The current classification pilot uses original synthetic titles and descriptions. Its schema checks verify quoted evidence against the supplied text.</dd></div>
@@ -48,7 +48,7 @@
     </section>
     <section aria-labelledby="analytics">
       <h2 id="analytics">Additional analytics and content tagging</h2>
-      <p>YouTube approval for this use case has not been granted. The application uses the existing YouTube dataset for baseline descriptive reporting. Development and validation of automated content tagging have used synthetic inputs. Any application of the proposed features to YouTube API Data will follow the scope of an approval if granted.</p>
+      <p>YouTube approval for this use case is pending. The command-line tool disables derived statistics, including averages, medians and quartiles, and automated tagging of YouTube API Data. The CSV exports retain YouTube as the source and include a link to the relevant channel or video. The local pilot uses original synthetic inputs.</p>
       <p><a href="https://developers.google.com/youtube/terms/derived-metrics-policy">YouTube’s additional analytics and data storage policy</a></p>
     </section>
   </main>
