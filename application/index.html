@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Technical overview and private review access for the Kids Animation Studio Research Tool.">
+  <meta name="theme-color" content="#f8f7fc">
+  <title>Application Overview | Kids Animation Studio Research Tool</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span>Kids Animation Studio <span>Research Tool</span></span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+      <a href="../index.html">Home</a>
+      <a href="../application/index.html" aria-current="page">Application Overview</a>
+      <a href="../privacy/index.html">Privacy Policy</a>
+      <a href="../terms/index.html">Terms of Service</a>
+      <a href="../contact/index.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="shell article">
+    <header class="page-intro">
+      <p class="eyebrow">Technical documentation</p>
+      <h1>Application Overview</h1>
+      <p class="lede">The application runs locally as a Python command-line tool on the operator’s Windows workstation. There is no publicly accessible application, login or hosted API endpoint.</p>
+    </header>
+    <section aria-labelledby="components">
+      <h2 id="components">Current components</h2>
+      <dl class="component-list">
+        <div><dt>Python</dt><dd>Runs discovery, collection, exports and offline descriptive reporting. The command-line tool requires explicit acceptance of the current privacy policy before research or analysis can begin.</dd></div>
+        <div><dt>YouTube Data API v3</dt><dd>Read-only requests retrieve public channel and video metadata and statistics. The collector tracks estimated quota use, caches responses and can resume interrupted work.</dd></div>
+        <div><dt>SQLite and CSV</dt><dd>Public metadata and collection state are stored on the workstation. CSV files support local review. The analysis module opens the source database read-only and writes its outputs separately.</dd></div>
+        <div><dt>Ollama and Qwen</dt><dd>The model runs on the same workstation through a loopback-only client. The current classification pilot uses original synthetic titles and descriptions. Its schema checks verify quoted evidence against the supplied text.</dd></div>
+      </dl>
+    </section>
+    <section id="review-access" class="status-panel">
+      <h2>Private access for a Google review</h2>
+      <p>The application has no demo account. For the YouTube API Services audit, the operator can provide a redacted end-to-end screencast through the official audit channel. The operator can also arrange a supervised screen share if the review team asks to see the workflow live. The demonstration can use synthetic inputs for the local model.</p>
+      <p>When the reviewer needs to observe live API access, the operator can run a limited read-only example with credentials kept off-screen and results scoped to the review. If Google requests a different method, the operator can agree a time-limited private walkthrough or a sanitized demonstration package through the official audit correspondence. API keys, raw research exports and the private source repository stay outside the public website.</p>
+      <p><a href="../contact/index.html">Contact the project operator</a> · <a href="https://developers.google.com/youtube/data/guides/quota_and_compliance_audits">YouTube quota and compliance audits</a></p>
+    </section>
+    <section aria-labelledby="analytics">
+      <h2 id="analytics">Additional analytics and content tagging</h2>
+      <p>YouTube approval for this use case has not been granted. The application uses the existing YouTube dataset for baseline descriptive reporting. Development and validation of automated content tagging have used synthetic inputs. Any application of the proposed features to YouTube API Data will follow the scope of an approval if granted.</p>
+      <p><a href="https://developers.google.com/youtube/terms/derived-metrics-policy">YouTube’s additional analytics and data storage policy</a></p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>Kids Animation Studio Research Tool</p>
+      <nav aria-label="Site policies">
+        <a href="../privacy/index.html">Privacy Policy</a>
+        <a href="../terms/index.html">Terms of Service</a>
+        <a href="../contact/index.html">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
